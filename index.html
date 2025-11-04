@@ -1,0 +1,474 @@
+
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Messenger</title>
+<style>
+body { font-family: "Segoe UI", Tahoma, Arial; background:#eceff5; margin:0; padding:20px; direction:rtl; }
+.chat-window { width: 440px; max-width:96vw; margin: 10px auto; background:white; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.12); overflow:hidden; }
+.header { padding:12px 16px; background:#f5f6f7; display:flex; align-items:center; gap:10px; }
+.avatar { width:40px; height:40px; border-radius:50%; background:#7aa1ff; color:white; display:flex; align-items:center; justify-content:center; font-weight:700; }
+.header .title { font-weight:700; }
+.messages { padding:16px; min-height:320px; background:linear-gradient(#fff,#f7f9fc); }
+.msg { margin:8px 0; display:flex; gap:8px; align-items:flex-end; }
+.msg .bubble { max-width:70%; padding:10px 12px; border-radius:18px; line-height:1.5; }
+.right { justify-content:flex-end; }
+.right .bubble { background:#0084ff; color:white; border-bottom-right-radius:4px; }
+.left .bubble { background:#f1f0f0; color:#111; border-bottom-left-radius:4px; }
+.smalltime { font-size:11px; color:#666; margin-top:6px; }
+.initial { width:34px; height:34px; border-radius:50%; background:#d1d8ff; display:flex; align-items:center; justify-content:center; font-weight:700; color:#123; }
+a { color:#1877f2; text-decoration:none; }
+a:hover { text-decoration:underline; }
+.footer { padding:10px 12px; background:#fafafa; display:flex; gap:8px; align-items:center; }
+.inputbox { flex:1; padding:10px; border-radius:20px; border:1px solid #e0e0e0; background:white; }
+</style>
+</head>
+<body>
+<div class="chat-window">
+  <div class="header">
+    <div class="avatar">ن</div>
+    <div>
+      <div class="title">نور و عمر</div>
+      <div class="smalltime">آخر ظهور: 2025-11-04 17:11</div>
+    </div>
+  </div>
+  <div class="messages">
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">صباح الفل يا قمري 🌞 نمتِ كويس؟</div>
+            <div class="smalltime">عمر • 2025-11-03 17:22</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">صباح النور يا حبي 😴 كنت لسه بحلم بينا بنجهز الشقة 😂</div>
+            <div class="smalltime">نور • 2025-11-03 17:26</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">هههههههه يا رب يتحقق قريب 🙈 شفتي اللينك اللي بعتّهولِك؟ <a href="https://olx.eg/apartment123" target="_blank">🔗 لينك</a></div>
+            <div class="smalltime">عمر • 2025-11-03 17:58</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">اه شوفته، الشقة تحفة 😍 بس المطبخ صغير شوية مش كده؟</div>
+            <div class="smalltime">نور • 2025-11-03 18:16</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">اه بس نقدر نفتحها ع الريسبشن تبقى تحفة ❤️</div>
+            <div class="smalltime">عمر • 2025-11-03 18:21</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">انت دماغك دايمًا فيها حلول 😂</div>
+            <div class="smalltime">نور • 2025-11-03 18:29</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">هو أنا لو ما شغلتش دماغي في شقتنا هشغلها في إيه 😂</div>
+            <div class="smalltime">عمر • 2025-11-03 18:58</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">هههه بحبك وانت بتتكلم كده ❤️</div>
+            <div class="smalltime">نور • 2025-11-03 19:17</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">وأنا بموت في كلامك يا نور 😍</div>
+            <div class="smalltime">عمر • 2025-11-03 19:33</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">بص بقى، النهارده هخلص شغل بدري شويه، نروح نشوف المعرض اللي فـ المعادي؟</div>
+            <div class="smalltime">نور • 2025-11-03 20:01</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">تمام جدًا 🙌 ونتغدى في Pizza Hut اللي هناك 🍕 <a href="https://maps.app.goo.gl/pizza_nile" target="_blank">🔗 لينك</a></div>
+            <div class="smalltime">عمر • 2025-11-03 20:06</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">هههه اتفقنا، بس القهوة عليّ المرة دي ☕</div>
+            <div class="smalltime">نور • 2025-11-03 20:37</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">مش هرفض 😂</div>
+            <div class="smalltime">عمر • 2025-11-03 20:40</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">بالمناسبة شوفت الفيديو دا؟ <a href="https://youtu.be/decor_home_ideas" target="_blank">🔗 لينك</a></div>
+            <div class="smalltime">نور • 2025-11-03 21:12</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">اه شفته، نفسي نعمل الديكور دا فـ أوضتنا ❤️</div>
+            <div class="smalltime">عمر • 2025-11-03 21:22</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">بس انت مش هتعرف تعلق الرفوف لوحدك 😂</div>
+            <div class="smalltime">نور • 2025-11-03 22:02</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">اوعي تفتكري كده 😎 انا شاطر فالمسامير والدريل</div>
+            <div class="smalltime">عمر • 2025-11-03 22:15</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">ههههه طب تمام، هستناك تشطبلي كل حاجة 😅</div>
+            <div class="smalltime">نور • 2025-11-03 22:27</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">وانتِ بس هتجيبي القهوة وأنا أشتغل 😂</div>
+            <div class="smalltime">عمر • 2025-11-03 22:45</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">خلاص، بس بقولك إيه؟ مريم بعتتلي إنها عايزة تيجي تشوف الشقة معانا 🙈</div>
+            <div class="smalltime">نور • 2025-11-03 23:10</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">يانهار أبيض، كده هتبدأ تسأل ألف سؤال 😂</div>
+            <div class="smalltime">عمر • 2025-11-03 23:19</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">ههههه سيبها تسأل، المهم تساعدنا في الاختيار 😅</div>
+            <div class="smalltime">نور • 2025-11-03 23:25</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">تمام، بس أنا شايف إن الشقة اللي شوفتها امبارح أريح بكتير من دي.</div>
+            <div class="smalltime">عمر • 2025-11-04 00:03</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">اللي فـ مدينة نصر؟</div>
+            <div class="smalltime">نور • 2025-11-04 00:18</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">اه بالظبط، فيها بلكونة حلوة وتهويتها كويسة جدًا 🌬️</div>
+            <div class="smalltime">عمر • 2025-11-04 00:36</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">انا بحب البلكونات 😍 نزرع فيها ورد ونعمل ركن كده للقهوة ☕🌸</div>
+            <div class="smalltime">نور • 2025-11-04 01:01</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">خلصت خلاص، كده حلمي اتحقق 😂</div>
+            <div class="smalltime">عمر • 2025-11-04 01:16</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">ههههه يا رومانتك يا عمر 😂</div>
+            <div class="smalltime">نور • 2025-11-04 01:47</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">بس بجد بفرح لما نتكلم عن حياتنا ❤️</div>
+            <div class="smalltime">عمر • 2025-11-04 01:58</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">وانا كمان، بحس كل حاجة بتتقفل لما تكون جنبي 😍</div>
+            <div class="smalltime">نور • 2025-11-04 02:03</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">طب استني أشوفك النهاردة بعد المعرض بقى 🙈</div>
+            <div class="smalltime">عمر • 2025-11-04 02:24</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">ان شاء الله 😍 بس لو خلصت بدري كلمتنيش هزعل 😤</div>
+            <div class="smalltime">نور • 2025-11-04 02:39</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">مش ممكن أعمل كده، دا أنا حتى بحلم بيكي وأنا صاحي 😂</div>
+            <div class="smalltime">عمر • 2025-11-04 02:51</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">هههه يا مجنون 😅</div>
+            <div class="smalltime">نور • 2025-11-04 02:56</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">استني هبعتلك صورة الكنبة اللي لقيتها أونلاين 👇</div>
+            <div class="smalltime">عمر • 2025-11-04 03:14</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">[📸 صورة مرفقة: كنبة رمادي أنيقة]</div>
+            <div class="smalltime">عمر • 2025-11-04 03:52</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">واااو، شيك جدًا 😍 دي تمشي مع الستارة اللي كنت عايزاها 👌</div>
+            <div class="smalltime">نور • 2025-11-04 04:08</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">تمام خلاص، دي اللي هناخدها 💪</div>
+            <div class="smalltime">عمر • 2025-11-04 04:39</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">كده تمام 😍 بحب إحساس إننا بنرتب لحياتنا سوا ❤️</div>
+            <div class="smalltime">نور • 2025-11-04 05:07</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">وانا أكتر يا نور، ربنا يخليكي ليا 🙏</div>
+            <div class="smalltime">عمر • 2025-11-04 05:20</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">آمين يا قلبي 😍 طب يلا روح نام شويه قبل المشوار 😂</div>
+            <div class="smalltime">نور • 2025-11-04 05:29</div>
+          </div>
+          
+        </div>
+        
+
+        <div class="msg right">
+          
+          <div>
+            <div class="bubble">تمام يا ست الناس 😂 تصبحى على كل خير ❤️</div>
+            <div class="smalltime">عمر • 2025-11-04 06:01</div>
+          </div>
+          <div class="initial">ع</div>
+        </div>
+        
+
+        <div class="msg left">
+          <div class="initial">ن</div>
+          <div>
+            <div class="bubble">وانت من أهله يا عمري 😘</div>
+            <div class="smalltime">نور • 2025-11-04 06:10</div>
+          </div>
+          
+        </div>
+        </div>
+  <div class="footer">
+    <div class="initial">ع</div>
+    <input class="inputbox" placeholder="اكتب رسالة..." />
+    <div class="initial">ن</div>
+  </div>
+</div>
+</body>
+</html>
